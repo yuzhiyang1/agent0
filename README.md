@@ -60,6 +60,10 @@
 
 后续内容会以学习笔记、示例代码和小项目的形式逐步补充。
 
+## 已发布内容
+
+- [5 分钟手搓第一个 Agent：Agent 其实没那么神秘](articles/2026-07-07-first-agent.md)
+
 ## 开源协议
 
 本项目采用 Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International，和 hello-agents 保持一致。
